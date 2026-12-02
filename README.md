@@ -1,5 +1,7 @@
 # llm-cli
 
+[![CI](https://github.com/Felabs1/rust-llm-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/Felabs1/rust-llm-cli/actions/workflows/ci.yml)
+
 A modular command-line LLM client written in Rust, backed by either the [OpenRouter](https://openrouter.ai) API or a local [Ollama](https://ollama.com) instance.
 
 Alongside the chat client it ships a retrieval toolkit: generate a vector for a string, ingest a text file into paragraph chunks, benchmark remote versus local embedding models by cosine similarity, persist the results to a [Qdrant](https://qdrant.tech) vector store running in Docker, and query that store by semantic similarity. `pipeline` runs read → chunk → embed → index as a single command.
